@@ -5,6 +5,6 @@
   <img src="./assets/glow.svg" alt="" width="800" />
 </p>
 
-<h3 align="center">Just a regular high school student in Indonesia learning the basics of programming. 
+<h4 align="center">Just a regular high school student in Indonesia learning the basics of programming. 
 
-Currently learning Rust, Codeforces (level 1000 and up), HTML maybe?? Looks fun so maybe.</h3>
+Currently learning Rust, Codeforces (level 1000 and up), HTML maybe?? Looks fun so maybe.</h4>
