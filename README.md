@@ -7,4 +7,4 @@
 
 <h3 align="center">Just a regular high school student in Indonesia learning the basics of programming. 
 
-Currently studying Rust, Codeforces (level 1000 and up), HTML maybe?? Looks fun so maybe.</h3>
+Currently learning Rust, Codeforces (level 1000 and up), HTML maybe?? Looks fun so maybe.</h3>
