@@ -2,20 +2,6 @@
 
 <h1><code>std::cout << "Hello, World!";</code></h1>
 
-
-<<<<<<< HEAD
-<a href="https://github.com/kenziearyark/calc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-calc-dark.svg"><img src="assets/project-calc-light.svg" width="49%" alt="calc"></picture></a>&nbsp;<a href="https://github.com/kenziearyark/codeforces"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-codeforces-dark.svg"><img src="assets/project-codeforces-light.svg" width="49%" alt="codeforces"></picture></a>
-
-<a href="https://github.com/kenziearyark/AQI-CPP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-aqi-cpp-dark.svg"><img src="assets/project-aqi-cpp-light.svg" width="49%" alt="AQI-CPP"></picture></a>
-=======
-<p>just a regular high school kid.</p>
-
-<p>
-  <a href="https://github.com/kenziearyark"><img src="https://img.shields.io/badge/GitHub-kenziearyark-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" /></a>
-  <a href="https://codeforces.com/profile/kenjie"><img src="https://img.shields.io/badge/Codeforces-C%2B%2B-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces C++" /></a>
-</p>
->>>>>>> parent of 565216f (Added Expressive Profile)
-
 <br />
 
 <img src="./assets/output.gif" alt="my sick animation" width="840" />
