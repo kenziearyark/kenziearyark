@@ -1,19 +1,46 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Heloo im kenziearyark"></picture>
+<h1><code>std::cout << "Hello, World!";</code></h1>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="30.505%" alt=""></picture><a href="https://www.instagram.com/kenziearyark/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.836%" alt="instagram"></picture></a><a href="https://codeforces.com/profile/kenjie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="20.151%" alt="codeforces"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="30.505%" alt=""></picture>
 
+<<<<<<< HEAD
 <a href="https://github.com/kenziearyark/calc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-calc-dark.svg"><img src="assets/project-calc-light.svg" width="49%" alt="calc"></picture></a>&nbsp;<a href="https://github.com/kenziearyark/codeforces"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-codeforces-dark.svg"><img src="assets/project-codeforces-light.svg" width="49%" alt="codeforces"></picture></a>
 
 <a href="https://github.com/kenziearyark/AQI-CPP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-aqi-cpp-dark.svg"><img src="assets/project-aqi-cpp-light.svg" width="49%" alt="AQI-CPP"></picture></a>
+=======
+<p>just a regular high school kid.</p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+<p>
+  <a href="https://github.com/kenziearyark"><img src="https://img.shields.io/badge/GitHub-kenziearyark-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" /></a>
+  <a href="https://codeforces.com/profile/kenjie"><img src="https://img.shields.io/badge/Codeforces-C%2B%2B-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces C++" /></a>
+</p>
+>>>>>>> parent of 565216f (Added Expressive Profile)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+<br />
 
-<a href="https://example.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/kenziearyark?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
-
-<a href="https://metawka.github.io/expressive-profile/?from=kenziearyark"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+<img src="./assets/output.gif" alt="my sick animation" width="840" />
 
 </div>
+
+
+### Languages & UI
+
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Slint-2379F4?style=for-the-badge&logo=slint&logoColor=white" alt="Slint" />
+</p>
+
+### Operating Systems & Shell
+
+<p>
+  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
+  <img src="https://img.shields.io/badge/Windows%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 11" />
+  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
+  <img src="https://img.shields.io/badge/Zsh-F15A24?style=for-the-badge&logo=zsh&logoColor=white" alt="Zsh" />
+</p>
+<br />
+
+<p align=center>thanks for stopping by</p>
