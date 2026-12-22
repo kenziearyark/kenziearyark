@@ -1,17 +1,1 @@
-<div align="center">
-<h1><code>std::cout << "Hello, World!";</code></h1>
-
-<br />
-
-<img src="./assets/output.gif" alt="my sick animation" width="840" />
-
-</div>
-
-<p>
-<span>
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,arch,debian,,slint," />
-</span>
-  
-<br/>
-
-<p align=center>thanks for stopping by</p>
+I'm just a regular high school kid figuring out how to code. Right now, I spend a lot of my free time messing around with C++, building user interfaces, and trying to understand how software actually works under the hood.
