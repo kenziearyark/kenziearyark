@@ -20,8 +20,7 @@
   "hidden": [
     "about",
     "projects",
-    "buttons",
-    "wave"
+    "buttons"
   ],
   "hero": {
     "greeting": "helooo im",
@@ -60,12 +59,12 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:typescript",
-            "label": "TypeScript"
+            "icon": "brand:cplusplus",
+            "label": "C++"
           },
           {
-            "icon": "brand:react",
-            "label": "React"
+            "icon": "brand:c",
+            "label": "C"
           },
           {
             "icon": "brand:python",
@@ -77,16 +76,24 @@
         "title": "Tools",
         "items": [
           {
+            "icon": "brand:codeblocks",
+            "label": "Code::blocks"
+          },
+          {
+            "icon": "brand:github",
+            "label": "GitHub"
+          },
+          {
             "icon": "brand:git",
             "label": "Git"
           },
           {
-            "icon": "brand:figma",
-            "label": "Figma"
+            "icon": "brand:archlinux",
+            "label": "Arch"
           },
           {
-            "icon": "brand:githubactions",
-            "label": "GitHub Actions"
+            "icon": "brand:figma",
+            "label": "Figma"
           }
         ]
       }
