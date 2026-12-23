@@ -1,7 +1,7 @@
 {
- "key": "97aa1ac9",
+ "key": "1a9aa5dd",
  "stars": 2,
- "contributions": 108,
+ "contributions": 144,
  "repos": 9,
  "followers": 3,
  "languages": [
@@ -11,15 +11,15 @@
   ],
   [
    "C++",
-   23455
+   25132
   ],
   [
    "Slint",
-   13787
+   13931
   ],
   [
    "CMake",
-   1393
+   1701
   ],
   [
    "Python",
@@ -118,7 +118,7 @@
     "today": false
    },
    {
-    "c": 13,
+    "c": 49,
     "day": 23,
     "today": true
    },
@@ -133,18 +133,18 @@
  },
  "pins": [
   {
-   "name": "calc",
-   "url": "https://github.com/kenziearyark/calc",
-   "text": "Realistic Calculator made with C++ and Slint.",
+   "name": "Wordle",
+   "url": "https://github.com/kenziearyark/Wordle",
+   "text": "Wordle made with C++ and Slint's UI framework.",
    "fork": false,
    "stars": 0,
    "language": "C",
    "topics": []
   },
   {
-   "name": "Wordle",
-   "url": "https://github.com/kenziearyark/Wordle",
-   "text": "Wordle made with C++ and Slint's UI framework.",
+   "name": "calc",
+   "url": "https://github.com/kenziearyark/calc",
+   "text": "Realistic Calculator made with C++ and Slint.",
    "fork": false,
    "stars": 0,
    "language": "C",
@@ -155,7 +155,7 @@
    "url": "https://github.com/anefzaoui/misterdownloadmanager",
    "text": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
    "fork": false,
-   "stars": 26691,
+   "stars": 26771,
    "language": "Rust",
    "topics": [
     "download-accelerator",
@@ -175,7 +175,7 @@
    "url": "https://github.com/tandpfun/skill-icons",
    "text": "Showcase your skills on your Github readme or resumé with ease ✨",
    "fork": false,
-   "stars": 13548,
+   "stars": 13547,
    "language": "SVG",
    "topics": [
     "icons",
