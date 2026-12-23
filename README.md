@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1><code>writeln!(io::stdout(), "It's Kenzie!")?;</code></h1>
+<h1><code>std::cout << "Hello, World!";</code></h1>
 
 
 <p>just a regular high school kid.</p>
