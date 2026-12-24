@@ -1,5 +1,5 @@
 {
- "key": "d621350a",
+ "key": "d7cb7aae",
  "stars": 2,
  "contributions": 145,
  "repos": 9,
@@ -159,7 +159,7 @@
    "url": "https://github.com/anefzaoui/misterdownloadmanager",
    "text": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
    "fork": false,
-   "stars": 26932,
+   "stars": 26985,
    "language": "Rust",
    "topics": [
     "download-accelerator",
@@ -179,7 +179,7 @@
    "url": "https://github.com/tandpfun/skill-icons",
    "text": "Showcase your skills on your Github readme or resumé with ease ✨",
    "fork": false,
-   "stars": 13550,
+   "stars": 13552,
    "language": "SVG",
    "topics": [
     "icons",
