@@ -1,7 +1,7 @@
 {
- "key": "b7b02688",
+ "key": "3d843130",
  "stars": 2,
- "contributions": 144,
+ "contributions": 147,
  "repos": 9,
  "followers": 3,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "C++",
-   35813
+   37974
   ],
   [
    "Slint",
@@ -128,7 +128,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 7,
     "day": 25,
     "today": true
    },
@@ -173,7 +173,7 @@
    "url": "https://github.com/anefzaoui/misterdownloadmanager",
    "text": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
    "fork": false,
-   "stars": 27116,
+   "stars": 27171,
    "language": "Rust",
    "topics": [
     "download-accelerator",
