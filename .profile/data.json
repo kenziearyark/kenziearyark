@@ -1,6 +1,6 @@
 {
- "key": "3d843130",
- "stars": 2,
+ "key": "7812a2f2",
+ "stars": 1,
  "contributions": 147,
  "repos": 9,
  "followers": 3,
@@ -173,7 +173,7 @@
    "url": "https://github.com/anefzaoui/misterdownloadmanager",
    "text": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
    "fork": false,
-   "stars": 27171,
+   "stars": 27185,
    "language": "Rust",
    "topics": [
     "download-accelerator",
@@ -193,7 +193,7 @@
    "url": "https://github.com/tandpfun/skill-icons",
    "text": "Showcase your skills on your Github readme or resumé with ease ✨",
    "fork": false,
-   "stars": 13551,
+   "stars": 13554,
    "language": "SVG",
    "topics": [
     "icons",
@@ -204,22 +204,6 @@
   }
  ],
  "all": [
-  {
-   "name": "AQI-CLI",
-   "url": "https://github.com/kenziearyark/AQI-CLI",
-   "text": "Reads PM2.5 data from PurpleAir and calculates it locally.",
-   "fork": false,
-   "stars": 1,
-   "language": "C++",
-   "topics": [
-    "aqi",
-    "aqi-monitor",
-    "cli",
-    "cpp",
-    "purpleair",
-    "purpleair-sensor"
-   ]
-  },
   {
    "name": "codeforces",
    "url": "https://github.com/kenziearyark/codeforces",
@@ -299,6 +283,22 @@
     "cpp",
     "game",
     "wordle"
+   ]
+  },
+  {
+   "name": "AQI-CLI",
+   "url": "https://github.com/kenziearyark/AQI-CLI",
+   "text": "Reads PM2.5 data from PurpleAir and calculates it locally.",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": [
+    "aqi",
+    "aqi-monitor",
+    "cli",
+    "cpp",
+    "purpleair",
+    "purpleair-sensor"
    ]
   },
   {
