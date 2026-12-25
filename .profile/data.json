@@ -1,7 +1,7 @@
 {
- "key": "b13ea6ef",
+ "key": "605c0e91",
  "stars": 2,
- "contributions": 145,
+ "contributions": 143,
  "repos": 9,
  "followers": 3,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "C++",
-   25132
+   35813
   ],
   [
    "Slint",
@@ -23,7 +23,7 @@
   ],
   [
    "Python",
-   157
+   363
   ]
  ],
  "days": [
@@ -128,7 +128,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 25,
     "today": true
    },
@@ -136,8 +136,8 @@
   ]
  ],
  "streak": {
-  "current": 7,
-  "longest": 7
+  "current": 8,
+  "longest": 8
  },
  "pins": [
   {
@@ -147,7 +147,12 @@
    "fork": false,
    "stars": 0,
    "language": "C",
-   "topics": []
+   "topics": [
+    "cpp",
+    "game",
+    "slint",
+    "wordle"
+   ]
   },
   {
    "name": "calc",
@@ -156,14 +161,19 @@
    "fork": false,
    "stars": 0,
    "language": "C",
-   "topics": []
+   "topics": [
+    "calculator",
+    "cpp",
+    "gui",
+    "slint"
+   ]
   },
   {
    "name": "misterdownloadmanager",
    "url": "https://github.com/anefzaoui/misterdownloadmanager",
    "text": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
    "fork": false,
-   "stars": 26994,
+   "stars": 27051,
    "language": "Rust",
    "topics": [
     "download-accelerator",
@@ -183,7 +193,7 @@
    "url": "https://github.com/tandpfun/skill-icons",
    "text": "Showcase your skills on your Github readme or resumé with ease ✨",
    "fork": false,
-   "stars": 13552,
+   "stars": 13551,
    "language": "SVG",
    "topics": [
     "icons",
@@ -195,13 +205,20 @@
  ],
  "all": [
   {
-   "name": "AQI-CPP",
-   "url": "https://github.com/kenziearyark/AQI-CPP",
+   "name": "AQI-CLI",
+   "url": "https://github.com/kenziearyark/AQI-CLI",
    "text": "Reads PM2.5 data from PurpleAir and calculates it locally.",
    "fork": false,
    "stars": 1,
    "language": "C++",
-   "topics": []
+   "topics": [
+    "aqi",
+    "aqi-monitor",
+    "cli",
+    "cpp",
+    "purpleair",
+    "purpleair-sensor"
+   ]
   },
   {
    "name": "codeforces",
@@ -216,13 +233,27 @@
    ]
   },
   {
+   "name": "codeforces-solutions",
+   "url": "https://github.com/kenziearyark/codeforces-solutions",
+   "text": "My codeforces solutions.",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
    "name": "Wordle",
    "url": "https://github.com/kenziearyark/Wordle",
    "text": "Wordle made with C++ and Slint's UI framework.",
    "fork": false,
    "stars": 0,
    "language": "C",
-   "topics": []
+   "topics": [
+    "cpp",
+    "game",
+    "slint",
+    "wordle"
+   ]
   },
   {
    "name": "kenziearyark",
@@ -240,16 +271,12 @@
    "fork": false,
    "stars": 0,
    "language": "C",
-   "topics": []
-  },
-  {
-   "name": "me-readme",
-   "url": "https://github.com/kenziearyark/me-readme",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
+   "topics": [
+    "calculator",
+    "cpp",
+    "gui",
+    "slint"
+   ]
   },
   {
    "name": "Coolle-CPP",
@@ -261,22 +288,34 @@
    "topics": []
   },
   {
-   "name": "Wordle-CPP",
-   "url": "https://github.com/kenziearyark/Wordle-CPP",
+   "name": "Wordle-CLI",
+   "url": "https://github.com/kenziearyark/Wordle-CLI",
    "text": "Wordle in CLI. Built with C++",
    "fork": false,
    "stars": 0,
    "language": "C++",
-   "topics": []
+   "topics": [
+    "cli",
+    "cpp",
+    "game",
+    "wordle"
+   ]
   },
   {
    "name": "AQI-Look-Up",
    "url": "https://github.com/kenziearyark/AQI-Look-Up",
-   "text": "One of my actually usefull apps EVER.",
+   "text": "Apple Shortcuts application.",
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
+   "topics": [
+    "apple",
+    "aqi",
+    "aqi-analysis",
+    "aqi-monitor",
+    "shortcuts",
+    "shortcuts-app"
+   ]
   }
  ]
 }
