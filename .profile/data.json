@@ -1,8 +1,8 @@
 {
- "key": "efb1a18",
- "stars": 1,
- "contributions": 149,
- "repos": 9,
+ "key": "8d5a4782",
+ "stars": 2,
+ "contributions": 153,
+ "repos": 10,
  "followers": 3,
  "languages": [
   [
@@ -11,15 +11,19 @@
   ],
   [
    "C++",
-   37974
+   121618
   ],
   [
    "Slint",
    13931
   ],
   [
+   "Java",
+   13205
+  ],
+  [
    "CMake",
-   1701
+   2723
   ],
   [
    "Python",
@@ -103,7 +107,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 4,
     "day": 27,
     "today": true
    },
@@ -116,24 +120,10 @@
   ]
  ],
  "streak": {
-  "current": 9,
-  "longest": 9
+  "current": 10,
+  "longest": 10
  },
  "pins": [
-  {
-   "name": "Wordle",
-   "url": "https://github.com/kenziearyark/Wordle",
-   "text": "Wordle made with C++ and Slint's UI framework.",
-   "fork": false,
-   "stars": 0,
-   "language": "C",
-   "topics": [
-    "cpp",
-    "game",
-    "slint",
-    "wordle"
-   ]
-  },
   {
    "name": "calc",
    "url": "https://github.com/kenziearyark/calc",
@@ -149,23 +139,26 @@
    ]
   },
   {
-   "name": "misterdownloadmanager",
-   "url": "https://github.com/anefzaoui/misterdownloadmanager",
-   "text": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+   "name": "LyricsDigger",
+   "url": "https://github.com/kenziearyark/LyricsDigger",
+   "text": "LyricsDigger is a light-weight app made for your Android DAP/phone for searching eLRC or LRC online.",
    "fork": false,
-   "stars": 27370,
-   "language": "Rust",
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Wordle",
+   "url": "https://github.com/kenziearyark/Wordle",
+   "text": "Wordle made with C++ and Slint's UI framework.",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
    "topics": [
-    "download-accelerator",
-    "download-manager",
-    "egui",
-    "idm-alternative",
-    "magnet",
-    "rust",
-    "torrent-client",
-    "video-downloader",
-    "yt-dlp",
-    "idm"
+    "cpp",
+    "game",
+    "slint",
+    "wordle"
    ]
   },
   {
@@ -184,6 +177,15 @@
   }
  ],
  "all": [
+  {
+   "name": "LyricsDigger",
+   "url": "https://github.com/kenziearyark/LyricsDigger",
+   "text": "LyricsDigger is a light-weight app made for your Android DAP/phone for searching eLRC or LRC online.",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
   {
    "name": "codeforces",
    "url": "https://github.com/kenziearyark/codeforces",
