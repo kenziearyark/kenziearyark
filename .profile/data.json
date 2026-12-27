@@ -1,5 +1,5 @@
 {
- "key": "4120304e",
+ "key": "efb1a18",
  "stars": 1,
  "contributions": 149,
  "repos": 9,
@@ -27,43 +27,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 6,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 7,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 8,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 9,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 10,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 11,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 12,
-    "today": false
-   }
-  ],
   [
    {
     "c": 1,
@@ -135,8 +98,21 @@
    {
     "c": 2,
     "day": 26,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -177,7 +153,7 @@
    "url": "https://github.com/anefzaoui/misterdownloadmanager",
    "text": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
    "fork": false,
-   "stars": 27357,
+   "stars": 27370,
    "language": "Rust",
    "topics": [
     "download-accelerator",
@@ -197,7 +173,7 @@
    "url": "https://github.com/tandpfun/skill-icons",
    "text": "Showcase your skills on your Github readme or resumé with ease ✨",
    "fork": false,
-   "stars": 13554,
+   "stars": 13556,
    "language": "SVG",
    "topics": [
     "icons",
