@@ -1,5 +1,5 @@
 {
- "key": "33b0e442",
+ "key": "6cadb600",
  "stars": 2,
  "contributions": 154,
  "repos": 10,
@@ -114,9 +114,13 @@
    {
     "c": 1,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -170,7 +174,7 @@
    "url": "https://github.com/tandpfun/skill-icons",
    "text": "Showcase your skills on your Github readme or resumé with ease ✨",
    "fork": false,
-   "stars": 13565,
+   "stars": 13566,
    "language": "SVG",
    "topics": [
     "icons",
