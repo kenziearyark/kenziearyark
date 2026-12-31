@@ -1,5 +1,5 @@
 {
- "key": "3da0db4f",
+ "key": "b4bfca7",
  "stars": 3,
  "contributions": 158,
  "repos": 12,
@@ -170,7 +170,14 @@
    "fork": true,
    "stars": 1,
    "language": "Python",
-   "topics": []
+   "topics": [
+    "experimental",
+    "ios",
+    "ipad",
+    "mod",
+    "apple",
+    "apple-a7"
+   ]
   },
   {
    "name": "Wordle",
@@ -191,7 +198,7 @@
    "url": "https://github.com/tandpfun/skill-icons",
    "text": "Showcase your skills on your Github readme or resumé with ease ✨",
    "fork": false,
-   "stars": 13567,
+   "stars": 13568,
    "language": "SVG",
    "topics": [
     "icons",
@@ -209,7 +216,14 @@
    "fork": true,
    "stars": 1,
    "language": "Python",
-   "topics": []
+   "topics": [
+    "experimental",
+    "ios",
+    "ipad",
+    "mod",
+    "apple",
+    "apple-a7"
+   ]
   },
   {
    "name": "LyricsDigger",
@@ -244,7 +258,7 @@
   {
    "name": "ideal-train",
    "url": "https://github.com/kenziearyark/ideal-train",
-   "text": "",
+   "text": "The",
    "fork": false,
    "stars": 0,
    "language": null,
